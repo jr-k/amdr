@@ -1,0 +1,12 @@
+{
+  "title": "AAAAA mdx",
+  "namespace": "aaaaa mdy",
+  "description": "AAAAA mdx",
+  "category": "auth",
+  "color": "green",
+  "icon": "icon.png",
+  "author": {
+    "name": "AAAAA mdx",
+    "homepage": "https://aaaaa.com"
+  }
+}
